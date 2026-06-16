@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silly Story Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>😂 Silly Story Generator</h1>
+
+    <label>Enter Custom Name</label>
+    <input
+        type="text"
+        id="customName"
+        placeholder="Enter your name">
+
+    <div class="country">
+
+        <label>
+            <input type="radio" name="country" id="us" checked>
+            US
+        </label>
+
+        <label>
+            <input type="radio" name="country" id="uk">
+            UK
+        </label>
+
+    </div>
+
+    <button class="randomize">
+        Generate Story
+    </button>
+
+    <div class="story"></div>
+
+</div>
+
+<script src="main.js"></script>
+
+</body>
+</html>
